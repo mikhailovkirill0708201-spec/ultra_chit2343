@@ -151,9 +151,9 @@ public final class Modules {
             }
             if (previous != -1) mc.options.useKey.setPressed(true);
         }
-
         private void stop() {
             if (previous == -1) return;
+        
             mc.options.useKey.setPressed(false);
             if (mc.player != null) mc.player.getInventory().setSelectedSlot(previous);
             previous = -1;
