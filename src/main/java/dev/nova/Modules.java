@@ -145,8 +145,8 @@ public final class Modules {
                     }
                 }
             } else if (mc.player.getHungerManager().getFoodLevel() >= 18
-                    || !inv.getMainHandStack().contains(DataComponentTypes.FOOD)) {
                 stop();
+                    if (!mc.player.getMainHandStack().contains(DataComponentTypes.FOOD)) {
                 return;
             }
             if (previous != -1) mc.options.useKey.setPressed(true);
