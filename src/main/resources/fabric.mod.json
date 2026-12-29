@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "nova",
+  "version": "1.0.0",
+  "name": "Nova Client",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.nova.NovaClient"] },
+  "mixins": ["nova.mixins.json"],
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*", "fabricloader": ">=0.16.0" }
+}
